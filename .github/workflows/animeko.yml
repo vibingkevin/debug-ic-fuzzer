@@ -31,41 +31,43 @@ jobs:
       matrix:
         include:
           - start_at: 0
-            commit_count: 10
-          - start_at: 10
-            commit_count: 10
-          - start_at: 20
-            commit_count: 10
+            commit_count: 15
+          - start_at: 15
+            commit_count: 15
           - start_at: 30
-            commit_count: 10
-          - start_at: 40
-            commit_count: 10
-          - start_at: 50
-            commit_count: 10
+            commit_count: 15
+          - start_at: 45
+            commit_count: 15
           - start_at: 60
-            commit_count: 10
-          - start_at: 70
-            commit_count: 10
-          - start_at: 80
-            commit_count: 10
-          - start_at: 90
-            commit_count: 10
+            commit_count: 15
+          - start_at: 75
+            commit_count: 25
           - start_at: 100
             commit_count: 10
           - start_at: 110
-            commit_count: 10
+            commit_count: 5
+          - start_at: 115
+            commit_count: 5
           - start_at: 120
             commit_count: 10
           - start_at: 130
             commit_count: 10
           - start_at: 140
-            commit_count: 10
+            commit_count: 5
+          - start_at: 145
+            commit_count: 5
           - start_at: 150
-            commit_count: 10
+            commit_count: 5
+          - start_at: 155
+            commit_count: 5
           - start_at: 160
-            commit_count: 10
+            commit_count: 5
+          - start_at: 165
+            commit_count: 5
           - start_at: 170
-            commit_count: 10
+            commit_count: 5
+          - start_at: 175
+            commit_count: 5
           - start_at: 180
             commit_count: 5
           - start_at: 185
@@ -75,38 +77,28 @@ jobs:
           - start_at: 195
             commit_count: 5
           - start_at: 200
-            commit_count: 5
-          - start_at: 205
-            commit_count: 5
+            commit_count: 10
           - start_at: 210
-            commit_count: 5
-          - start_at: 215
-            commit_count: 5
+            commit_count: 10
           - start_at: 220
-            commit_count: 5
-          - start_at: 225
-            commit_count: 5
+            commit_count: 10
           - start_at: 230
             commit_count: 5
           - start_at: 235
             commit_count: 5
           - start_at: 240
-            commit_count: 5
-          - start_at: 245
-            commit_count: 5
+            commit_count: 10
           - start_at: 250
             commit_count: 5
           - start_at: 255
-            commit_count: 5
-          - start_at: 260
-            commit_count: 5
+            commit_count: 10
           - start_at: 265
             commit_count: 5
           - start_at: 270
-            commit_count: 10
-          - start_at: 280
             commit_count: 5
-          - start_at: 285
+          - start_at: 275
+            commit_count: 8
+          - start_at: 283
             commit_count: 5
             guard: true
     env:
