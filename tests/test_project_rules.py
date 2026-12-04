@@ -58,7 +58,7 @@ def test_feed_flow_project_rules():
     job = workflow["jobs"]["replay"]
     matrix = job["strategy"]["matrix"]["include"]
     start_at = [page["start_at"] for page in matrix]
-    assert start_at == [0, 250, 500]
-    assert [page for page in matrix if page.get("guard")] == [{"start_at": 500, "guard": True}]
+    assert start_at == [0, 325, 650]
+    assert [page for page in matrix if page.get("guard")] == [{"start_at": 650, "guard": True}]
     replay = next(step["run"] for step in job["steps"] if step.get("name") == "Replay page")
-    assert "--commit-count 250" in replay
+    assert "--commit-count 325" in replay
