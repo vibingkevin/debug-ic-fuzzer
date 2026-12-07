@@ -85,7 +85,7 @@ def test_animeko_project_rules():
     assert project["task"] == ":app:shared:linkPodDebugFrameworkIosArm64"
     job = workflow["jobs"]["replay"]
     matrix = job["strategy"]["matrix"]["include"]
-    assert [page["start_at"] for page in matrix] == [0, 15, 30, 45, 60, 75, 100, 110, 115, 120, 130, 140, 145, 150, 155, 160, 165, 170, 175, 180, 185, 190, 195, 200, 210, 220, 230, 235, 240, 250, 255, 265, 270, 275, 283]
+    assert [page["start_at"] for page in matrix] == [0, 15, 30, 45, 60, 75, 90, 100, 110, 115, 120, 130, 140, 145, 150, 155, 160, 165, 170, 175, 180, 185, 190, 195, 200, 205, 210, 220, 230, 235, 240, 245, 250, 255, 265, 270, 275, 283]
     assert [page for page in matrix if page.get("guard")] == [{"start_at": 283, "commit_count": 5, "guard": True}]
     pages = [page for page in matrix if not page.get("guard")]
     assert sum(page["commit_count"] for page in pages) == 283
